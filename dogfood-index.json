@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "prepared_at": "2026-12-12T21:39:34Z",
+  "prepared_at": "2026-12-19T21:36:46Z",
   "line": {
     "repo": "nsiccha/Makie.jl",
     "ref": "dogfood",
-    "sha": "3f0f491473af3e29a85bbfab1a3f177c104904a0"
+    "sha": "60bb6fc87a4949a255cb0e2eb97a9ea8eefeb020"
   },
   "upstream": {
     "repo": "MakieOrg/Makie.jl",
     "ref": "master",
-    "sha": "e9f86d610cd528a35b57d6a43021913de0ff7404"
+    "sha": "8c8c6f487b9ca35df4e54550837a5d9eead98158"
   },
   "problems": [
     {
@@ -56,35 +56,13 @@
           "julia": "1.10.12"
         },
         {
-          "base": "967f037ab60d95f75f7900a6f480c6a4cf355204",
-          "tests": [
-            "Pkg.precompile with strict=true",
-            "Load Makie",
-            "Compare package tree with Manifest"
-          ],
-          "result": "passed",
-          "detail": "Makie 0.24.17 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
-          "julia": "1.10.12"
-        },
-        {
-          "base": "967f037ab60d95f75f7900a6f480c6a4cf355204",
-          "tests": [
-            "Pkg.precompile with strict=true",
-            "Load CairoMakie",
-            "Compare package tree with Manifest"
-          ],
-          "result": "passed",
-          "detail": "CairoMakie 0.15.17 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
-          "julia": "1.10.12"
-        },
-        {
-          "base": "3f0f491473af3e29a85bbfab1a3f177c104904a0",
+          "base": "60bb6fc87a4949a255cb0e2eb97a9ea8eefeb020",
           "tests": [
             "Strict Makie and CairoMakie precompile",
             "CairoMakie per-segment linewidth regression"
           ],
           "result": "passed",
-          "detail": "Loaded the merge with the existing graphics versions, checked removal of the FFTA dependency and ran the two segment checks. Tested with a patched Julia 1.10.12 build.",
+          "detail": "Loaded the merge with current graphics versions and ran the two segment checks. Tested with a patched Julia 1.10.12 build.",
           "julia": "1.10.12"
         }
       ]
@@ -143,35 +121,13 @@
           "julia": "1.10.12"
         },
         {
-          "base": "967f037ab60d95f75f7900a6f480c6a4cf355204",
-          "tests": [
-            "Pkg.precompile with strict=true",
-            "Load Makie",
-            "Compare package tree with Manifest"
-          ],
-          "result": "passed",
-          "detail": "Makie 0.24.17 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
-          "julia": "1.10.12"
-        },
-        {
-          "base": "967f037ab60d95f75f7900a6f480c6a4cf355204",
-          "tests": [
-            "Pkg.precompile with strict=true",
-            "Load CairoMakie",
-            "Compare package tree with Manifest"
-          ],
-          "result": "passed",
-          "detail": "CairoMakie 0.15.17 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
-          "julia": "1.10.12"
-        },
-        {
-          "base": "3f0f491473af3e29a85bbfab1a3f177c104904a0",
+          "base": "60bb6fc87a4949a255cb0e2eb97a9ea8eefeb020",
           "tests": [
             "Strict Makie and CairoMakie precompile",
             "CairoMakie per-segment linewidth regression"
           ],
           "result": "passed",
-          "detail": "Loaded the merge with the existing graphics versions, checked removal of the FFTA dependency and ran the two segment checks. Tested with a patched Julia 1.10.12 build.",
+          "detail": "Loaded the merge with current graphics versions and ran the two segment checks. Tested with a patched Julia 1.10.12 build.",
           "julia": "1.10.12"
         }
       ]
@@ -220,35 +176,13 @@
           "julia": "1.10.12"
         },
         {
-          "base": "967f037ab60d95f75f7900a6f480c6a4cf355204",
-          "tests": [
-            "Pkg.precompile with strict=true",
-            "Load Makie",
-            "Compare package tree with Manifest"
-          ],
-          "result": "passed",
-          "detail": "Makie 0.24.17 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
-          "julia": "1.10.12"
-        },
-        {
-          "base": "967f037ab60d95f75f7900a6f480c6a4cf355204",
-          "tests": [
-            "Pkg.precompile with strict=true",
-            "Load CairoMakie",
-            "Compare package tree with Manifest"
-          ],
-          "result": "passed",
-          "detail": "CairoMakie 0.15.17 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
-          "julia": "1.10.12"
-        },
-        {
-          "base": "3f0f491473af3e29a85bbfab1a3f177c104904a0",
+          "base": "60bb6fc87a4949a255cb0e2eb97a9ea8eefeb020",
           "tests": [
             "Strict Makie and CairoMakie precompile",
             "CairoMakie per-segment linewidth regression"
           ],
           "result": "passed",
-          "detail": "Loaded the merge with the existing graphics versions, checked removal of the FFTA dependency and ran the two segment checks. Tested with a patched Julia 1.10.12 build.",
+          "detail": "Loaded the merge with current graphics versions and ran the two segment checks. Tested with a patched Julia 1.10.12 build.",
           "julia": "1.10.12"
         }
       ]
@@ -261,8 +195,8 @@
       "upstream_refs": [],
       "draft": {
         "title": "CairoMakie: `linewidth` with one value per segment errors in `linesegments`, `vlines` and `hlines`",
-        "body": "- **Makie version:** Makie 0.24.17, CairoMakie 0.15.17. The code in question is unchanged on `master` at `e9f86d61`.\n- **Fresh environment:** not tried on a fresh registered install. The failure below comes from running `master`'s `add_projected_line_points!` unchanged inside a CairoMakie 0.15.17 session, on Julia 1.10.12.\n- **Platform:** Linux x86_64, no GPU involved.\n- **Backend:** CairoMakie.\n\n### Minimal example\n\n```julia\nusing CairoMakie\n\n# three segments, three widths\nlinesegments(Point2f[(0, 0), (1, 1), (1, 0), (2, 1), (2, 0), (3, 1)]; linewidth = [1, 4, 8])\nvlines([1.0, 2.0, 3.0]; linewidth = [1, 4, 8])\nhlines([1.0, 2.0, 3.0]; linewidth = [1, 4, 8])\n```\n\nEach of the three throws when the figure is drawn:\n\n```\nERROR: Cairo doesn't support two different line widths (1.0 and 4.0 at the endpoints of a line.\n```\n\nGiving the same widths once per point (`linewidth = [1, 1, 4, 4, 8, 8]`) draws correctly, so the per-segment form is what fails.\n\n### Cause\n\nMakie expands a per-segment attribute to one value per point in `attribute_per_pos!` and stores the result as `:uniform_linewidth` (`Makie/src/compute-plots.jl`, `attribute_per_pos!(attr, :linewidth, :uniform_linewidth)`). GLMakie and WGLMakie read `:uniform_linewidth`. CairoMakie instead registers the raw attribute as the input of its clipping step in `CairoMakie/src/lines.jl`:\n\n```julia\ninputs = [:clipspace_points, :computed_color, :linewidth, :is_lines_plot, :uniform_clip_planes, :resolution]\n```\n\n`draw_multi_segments` then indexes the widths by point (`sv_getindex(linewidths, i)` and `i + 1`), so with one width per segment it compares the widths of two different segments and raises the error above.\n\n### Suggested fix\n\nUse the expanded attribute in that input list:\n\n```julia\ninputs = [:clipspace_points, :computed_color, :uniform_linewidth, :is_lines_plot, :uniform_clip_planes, :resolution]\n```\n\nWith this one-word change all three calls above draw, and the per-point form still works. A regression test for `CairoMakie/test/issues.jl` that renders `linesegments`, `vlines` and `hlines` with and without a dash pattern, and compares the image against the per-point form, is in [this commit](https://github.com/nsiccha/Makie.jl/commit/967f037ab60d95f75f7900a6f480c6a4cf355204). The reference image tests were not run with the change.\n",
-        "prepared_at": "2026-12-12T21:13:22Z"
+        "body": "- **Makie version:** Makie 0.24.17, CairoMakie 0.15.17. The code in question is the same on `master` at `e9f86d610cd528a35b57d6a43021913de0ff7404`.\n- **Fresh environment:** yes. `Pkg.activate(temp = true); Pkg.add(\"CairoMakie\")` on Julia 1.10.12 resolved the versions above, and the three calls below fail there.\n- **Platform:** Linux x86_64, no GPU involved.\n- **Backend:** CairoMakie.\n\n### Minimal example\n\n```julia\nusing CairoMakie\n\n# three segments, three widths\nlinesegments(Point2f[(0, 0), (1, 1), (1, 0), (2, 1), (2, 0), (3, 1)]; linewidth = [1, 4, 8])\nvlines([1.0, 2.0, 3.0]; linewidth = [1, 4, 8])\nhlines([1.0, 2.0, 3.0]; linewidth = [1, 4, 8])\n```\n\nEach of the three throws when the figure is drawn:\n\n```\nERROR: Cairo doesn't support two different line widths (1.0 and 4.0 at the endpoints of a line.\n```\n\nGiving the same widths once per point (`linewidth = [1, 1, 4, 4, 8, 8]`) draws correctly, so the per-segment form is what fails.\n\n### Cause\n\nMakie expands a per-segment attribute to one value per point in `attribute_per_pos!` and stores the result as `:uniform_linewidth` (`Makie/src/compute-plots.jl`, `attribute_per_pos!(attr, :linewidth, :uniform_linewidth)`). GLMakie and WGLMakie read `:uniform_linewidth`. CairoMakie instead registers the raw attribute as the input of its clipping step in `CairoMakie/src/lines.jl`:\n\n```julia\ninputs = [:clipspace_points, :computed_color, :linewidth, :is_lines_plot, :uniform_clip_planes, :resolution]\n```\n\n`draw_multi_segments` then indexes the widths by point (`sv_getindex(linewidths, i)` and `i + 1`), so with one width per segment it compares the widths of two different segments and raises the error above.\n\n### Suggested fix\n\nUse the expanded attribute in that input list:\n\n```julia\ninputs = [:clipspace_points, :computed_color, :uniform_linewidth, :is_lines_plot, :uniform_clip_planes, :resolution]\n```\n\nWith this one-word change all three calls above draw, and the per-point form still works. A regression test for `CairoMakie/test/issues.jl` that renders `linesegments`, `vlines` and `hlines` with and without a dash pattern, and compares the image against the per-point form, is in [this commit](https://github.com/nsiccha/Makie.jl/commit/967f037ab60d95f75f7900a6f480c6a4cf355204). The reference image tests were not run with the change.\n",
+        "prepared_at": "2026-12-13T00:38:35Z"
       },
       "fix": {
         "originals": [
@@ -305,35 +239,13 @@
           "julia": "1.10.12"
         },
         {
-          "base": "967f037ab60d95f75f7900a6f480c6a4cf355204",
-          "tests": [
-            "Pkg.precompile with strict=true",
-            "Load Makie",
-            "Compare package tree with Manifest"
-          ],
-          "result": "passed",
-          "detail": "Makie 0.24.17 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
-          "julia": "1.10.12"
-        },
-        {
-          "base": "967f037ab60d95f75f7900a6f480c6a4cf355204",
-          "tests": [
-            "Pkg.precompile with strict=true",
-            "Load CairoMakie",
-            "Compare package tree with Manifest"
-          ],
-          "result": "passed",
-          "detail": "CairoMakie 0.15.17 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
-          "julia": "1.10.12"
-        },
-        {
-          "base": "3f0f491473af3e29a85bbfab1a3f177c104904a0",
+          "base": "60bb6fc87a4949a255cb0e2eb97a9ea8eefeb020",
           "tests": [
             "Strict Makie and CairoMakie precompile",
             "CairoMakie per-segment linewidth regression"
           ],
           "result": "passed",
-          "detail": "Loaded the merge with the existing graphics versions, checked removal of the FFTA dependency and ran the two segment checks. Tested with a patched Julia 1.10.12 build.",
+          "detail": "Loaded the merge with current graphics versions and ran the two segment checks. Tested with a patched Julia 1.10.12 build.",
           "julia": "1.10.12"
         }
       ]
