@@ -60,3 +60,23 @@ end
     covered = [count(c -> Makie.Colors.gray(Makie.Colors.Gray(c)) < 0.5, column[rows]) for rows in (76:105, 46:75, 16:45)]
     @test covered[1] < covered[2] < covered[3]
 end
+
+@testset "arrows2d with Cycled colors (#5913)" begin
+    points = [Point2f(0, 0), Point2f(0, 0.5)]
+    directions = [Vec2f(1, 0.2), Vec2f(0.8, -0.1)]
+
+    fig, ax, p = arrows2d(points, directions, color = Cycled(1))
+    cpalette = ax.scene.theme.palette[:color][]
+    Makie.colorbuffer(fig; backend = CairoMakie)
+    @test p.calculated_shaftcolor[] == cpalette[1]
+    @test p.calculated_tipcolor[] == cpalette[1]
+
+    fig, ax, p = arrows2d(
+        points, directions,
+        color = :black, tailcolor = Cycled(3), shaftcolor = Cycled(1), tipcolor = Cycled(2)
+    )
+    Makie.colorbuffer(fig; backend = CairoMakie)
+    @test p.calculated_tailcolor[] == cpalette[3]
+    @test p.calculated_shaftcolor[] == cpalette[1]
+    @test p.calculated_tipcolor[] == cpalette[2]
+end
