@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "prepared_at": "2026-12-19T21:36:46Z",
+  "prepared_at": "2026-12-26T19:19:45Z",
   "line": {
     "repo": "nsiccha/Makie.jl",
     "ref": "dogfood",
-    "sha": "60bb6fc87a4949a255cb0e2eb97a9ea8eefeb020"
+    "sha": "6a2cb06b07d675f6569e37fa5b5f495630ac4f16"
   },
   "upstream": {
     "repo": "MakieOrg/Makie.jl",
@@ -70,7 +70,7 @@
     {
       "id": "freetype-215",
       "title": "Render with the repaired FreeType 2.15 build",
-      "summary": "The Cairo backend excludes the newer FreeType series. The relaxed bound relies on the native transform corrections.",
+      "summary": "CairoMakie needs the native glyph transform fixes in the 2.15.1 build. The compatibility range accepts 2.0 through 2.14 and exactly 2.15.1.",
       "role": "fix",
       "upstream_refs": [
         {
@@ -81,9 +81,11 @@
       "draft": null,
       "fix": {
         "originals": [
-          "5eb5e557bf9c987d4556ae2a13e0d7933ae2ae16"
+          "5eb5e557bf9c987d4556ae2a13e0d7933ae2ae16",
+          "6a2cb06b07d675f6569e37fa5b5f495630ac4f16"
         ],
-        "commits": []
+        "commits": [],
+        "why_together": "The first change permits the repaired build. The follow-up restricts the 2.15 series to exactly 2.15.1."
       },
       "depends_on": [
         "nsiccha/FreeType2_jll.jl#native"
@@ -129,6 +131,15 @@
           "result": "passed",
           "detail": "Loaded the merge with current graphics versions and ran the two segment checks. Tested with a patched Julia 1.10.12 build.",
           "julia": "1.10.12"
+        },
+        {
+          "base": "6a2cb06b07d675f6569e37fa5b5f495630ac4f16",
+          "tests": [
+            "Load Makie and CairoMakie in a copy of the AlgebraOfVega gallery environment",
+            "Render a chart with a Greek letter in its title to PNG"
+          ],
+          "result": "passed",
+          "detail": "Makie and CairoMakie loaded with FreeType2_jll 2.15.1 and the pinned graphics libraries on Linux. The PNG signature matched and the rendered title included β."
         }
       ]
     },
